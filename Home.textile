@@ -15,12 +15,12 @@ For Pyrocko:
 * scipy
 * python-dev
 * libmseed (tarball is included)
-* evalresp (tarball is included)
+* evalresp (only libevresp from this package, tarball is included, could be made optional)
 * "progressbar":http://pypi.python.org/pypi/progressbar (optional)
 
 Additional prerequisites for Snuffler:
 
-* gmtpy ()
+* gmtpy (will soon not be needed any more)
 * python-qt4
 * python-qt4-opengl
 

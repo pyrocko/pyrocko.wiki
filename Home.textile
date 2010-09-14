@@ -14,9 +14,20 @@ For Pyrocko:
 * numpy-dev
 * scipy
 * python-dev
+* libmseed (tarball is included)
+* evalresp (tarball is included)
+* "progressbar":http://pypi.python.org/pypi/progressbar (optional)
 
 Additional prerequisites for Snuffler:
 
 * gmtpy ()
 * python-qt4
 * python-qt4-opengl
+
+Optionally, if you want to see live seismograms with snuffslink
+
+* slinktool
+
+Optionally, if you want to use the rdseed.py module
+
+* rdseed

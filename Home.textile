@@ -1,2 +1,5 @@
+h1. Pyrocko Wiki
 
-"There now is a mailing list for snuffler":https://lists.zmaw.de/mailman/listinfo/snuffler
+h2. Mailing list
+
+You may ask questions about Snuffler and Pyrocko on the "snuffler mailing list":https://lists.zmaw.de/mailman/listinfo/snuffler .

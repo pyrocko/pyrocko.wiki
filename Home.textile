@@ -1,1 +1,2 @@
-Welcome to the pyrocko wiki!
+
+"There now is a mailing list for snuffler":https://lists.zmaw.de/mailman/listinfo/snuffler

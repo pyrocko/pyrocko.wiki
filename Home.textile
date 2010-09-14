@@ -18,7 +18,6 @@ For Pyrocko:
 
 Additional prerequisites for Snuffler:
 
-* gmtpy (will soon not be needed any more)
 * python-qt4
 * python-qt4-opengl
 

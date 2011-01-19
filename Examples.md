@@ -7,7 +7,7 @@ Read a test file ([test.mseed](http://kinherd.org/test.mseed)), containing a thr
     traces = io.load('test.mseed')
    
     for tr in traces:
-        tr.lowpass(4, 0.02)
+        tr.lowpass(4, 0.02)   # 4th order, 0.02 Hz
     
     io.save(traces, 'filtered.mseed')
 

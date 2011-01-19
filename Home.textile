@@ -35,4 +35,4 @@ bc. python ./setup.py install
 
 h2. Examples
 
-"Examples":Examples
+"wiki/Examples":Examples

@@ -1,6 +1,6 @@
 ## Load, filter, save
 
-Read a test file ([test.mseed]()), containing a three component seismogram, Butterworth lowpass filter the seismograms and dump the filtered seismograms to a new file.
+Read a test file ([test.mseed](http://kinherd.org/test.mseed)), containing a three component seismogram, Butterworth lowpass filter the seismograms and dump the filtered seismograms to a new file.
 
     from pyrocko import io
 

@@ -28,3 +28,36 @@ Getting Pyrocko
 ::
 
  git clone git://github.com/emolch/pyrocko.git pyrocko
+
+Installing Pyrocko
+------------------
+
+Enter the top directory of Pyrocko.
+
+::
+
+ cd pyrocko/
+
+
+First compile libmseed. Its tarball is included in the top directory of Pyrocko.
+
+::
+
+ tar -xzvf libmseed-2.5.1.tar.gz
+ cd libmseed/
+ make gcc
+ cd ..
+ 
+Next, compile and install the evalresp library. The tarball is included in the top directory of Pyrocko. You may install it as a shared library (see below), or try with a static library (if you don't want to install evalresp).
+
+::
+
+ tar -xzvf evalresp-3.3.0.tar.gz
+ cd evalresp-3.3.0/
+ ./configure --enable-shared
+ make
+ sudo make install
+ cd ..
+
+
+

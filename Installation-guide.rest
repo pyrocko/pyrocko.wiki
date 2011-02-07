@@ -15,6 +15,5 @@ The following packages are required before installing Pyrocko. Most should be av
 * slinktool_ (optionally, if you want to see live seismograms with snuffslink)
 * rdseed (optionally, if you want to use the rdseed.py module)
 
-.. _progressbar: http://pypi.python.org/pypi/progressbar (optional)
-
+.. _progressbar: http://pypi.python.org/pypi/progressbar
 .. _slinktool: http://www.iris.edu/data/dmc-seedlink.htm

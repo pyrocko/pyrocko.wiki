@@ -1,7 +1,7 @@
 Prerequisites
 -------------
 
-The following packages are required before installing Pyrocko. Most should be available through your system's package manager.
+The following packages are required to use Pyrocko.
 
 * python-numpy
 * python-numpy-dev

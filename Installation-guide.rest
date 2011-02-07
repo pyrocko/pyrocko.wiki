@@ -61,7 +61,13 @@ Next, compile and install the evalresp library. Its tarball is also included in 
 
 Now compile and install Pyrocko itself.
 
+::
+
  python setup.py install
 
 If you would like to install it to a different location, you may use the ``--prefix`` option to ``configure`` (You will have to update the environment variables ``$PATH``, ``$PYTHONPATH``, and ``$LD_LIBRARY_PATH`` to use the custom installation).
+
+::
+ 
+ python setup.py install --prefix=/bonus    # ...and update PATH, PYTHONPATH, and LD_LIBRARY_PATH
 

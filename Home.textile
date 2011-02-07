@@ -6,8 +6,6 @@ You may get help on Snuffler and Pyrocko on the "Snuffler mailing list":https://
 
 "Installation guide":wiki/Installation-guide
 
-bc. python ./setup.py install
-
 h2. Examples
 
 "Examples":wiki/Examples

@@ -25,9 +25,12 @@ The following packages are required to use Pyrocko:
 Getting Pyrocko
 ---------------
 
+The simplest way of downloading Pyrocko is by using Git.
+
 ::
 
  git clone git://github.com/emolch/pyrocko.git pyrocko
+
 
 Installing the included prerequisites (libmseed and libevresp)
 --------------------------------------------------------------
@@ -70,3 +73,12 @@ If you would like to install it to a different location, you may use the ``--pre
  
  python setup.py install --prefix=/bonus    # ...and update PATH, PYTHONPATH, and LD_LIBRARY_PATH
 
+
+
+Updating
+--------
+
+If you later want to update Pyrocko, run this from within Pyrocko's top directory:: 
+
+ git pull origin master 
+ python setup.py install  

@@ -15,14 +15,8 @@ h2. Prerequisites
 * libmseed (tarball is included)
 * evalresp (only libevresp from this package, tarball is included, could be made optional)
 * "progressbar":http://pypi.python.org/pypi/progressbar (optional)
-
-Optionally, if you want to see live seismograms with snuffslink
-
-* slinktool
-
-Optionally, if you want to use the rdseed.py module
-
-* rdseed
+* slinktool (Optionally, if you want to see live seismograms with snuffslink)
+* rdseed (Optionally, if you want to use the rdseed.py module)
 
 h2. Installation
 

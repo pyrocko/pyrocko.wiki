@@ -13,7 +13,8 @@ The following packages are required before installing Pyrocko. Most should be av
 * evalresp (only libevresp from this package, tarball is included, could be made optional)
 * progressbar_ (optional)
 * slinktool_ (optionally, if you want to see live seismograms with snuffslink)
-* rdseed (optionally, if you want to use the rdseed.py module)
+* rdseed_ (optionally, if you want to use the rdseed.py module)
 
 .. _progressbar: http://pypi.python.org/pypi/progressbar
 .. _slinktool: http://www.iris.edu/data/dmc-seedlink.htm
+.. _rdseed: http://www.iris.edu/software/downloads/rdseed_request.htm

@@ -29,20 +29,16 @@ Getting Pyrocko
 
  git clone git://github.com/emolch/pyrocko.git pyrocko
 
-Installing the included prerequisites
--------------------------------------
+Installing the included prerequisites (libmseed and libevresp)
+--------------------------------------------------------------
 
-Enter the top directory of Pyrocko.
-
-::
-
- cd pyrocko/
-
+If you already have these libraries installed, these steps might not be necessary.
 
 First compile libmseed. Its tarball is included in the top directory of Pyrocko.
 
 ::
 
+ cd pyrocko/
  tar -xzvf libmseed-2.5.1.tar.gz
  cd libmseed/
  make gcc

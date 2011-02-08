@@ -81,7 +81,7 @@ If you would like to install it to a different location than ``/usr/local`` (or 
 Updating
 --------
 
-If you later want to update Pyrocko, run this from within Pyrocko's top directory:: 
+If you later want to update Pyrocko, run the following from within Pyrocko's top directory:: 
 
  git pull origin master 
  python setup.py install  

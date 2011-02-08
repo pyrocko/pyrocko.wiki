@@ -15,4 +15,5 @@ Documentation
 * `Examples`_
 
 
-.. _`Installation guide`: wiki/
+.. _`Installation guide`: wiki/Installation-guide
+.. _`Examples`: wiki/Examples

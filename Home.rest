@@ -11,7 +11,7 @@ You may get help on Snuffler and Pyrocko on the `Snuffler mailing list`_. There 
 Documentation
 -------------
 
-* *`Installation guide`_*
+* **`Installation guide`_**
 * `Examples`_
 
 

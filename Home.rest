@@ -1,5 +1,5 @@
-Pyrocko and Snuffler Wiki
-=========================
+A Wiki for Pyrocko and Snuffler
+===============================
 
 Mailing list
 ------------
@@ -13,3 +13,6 @@ Documentation
 
 * `Installation guide`_
 * `Examples`_
+
+
+.. _`Installation guide`: wiki/

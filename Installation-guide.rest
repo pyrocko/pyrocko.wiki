@@ -29,6 +29,7 @@ The simplest way of downloading Pyrocko is by using Git.
 
 ::
 
+ cd ~/src/   # or wherever you keep your sources...
  git clone git://github.com/emolch/pyrocko.git pyrocko
 
 

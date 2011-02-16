@@ -35,3 +35,20 @@ Create a trace object from scratch
     t2 = trace.Trace(station='TEST', channel='N', deltat=0.5, tmin=tmin, ydata=data)
     io.save([t1,t2], 'my_precious_traces.mseed')            # all traces in one file
     io.save([t1,t2], 'my_precious_trace_%(channel)s.mseed') # each file one channel
+
+Extracting part of a trace
+--------------------------
+
+::
+
+    from pyrocko import io
+
+    traces = io.load('test.mseed')
+    t = traces[0]
+    
+    # extract a copy of a part of t
+    extracted = t.chop(t.tmin+10, t.tmax-10, inplace=False)
+
+    # in-place operation modifies t itself
+    t.chop(t.tmin+10, t.tmax-10)
+

@@ -73,23 +73,13 @@ Reorganizing a dataset into hour-files
             
     # iterate over the data, with a window length of one hour
     for traces in p.chopper(tmin=tmin, tinc=3600):
-        
-        # in each iteration we get all data for the current time window as a list 
-        # of traces
-        
         if traces:    # the list could be empty due to gaps
-            
-            
             window_start = traces[0].wmin
-            
             timestring = util.time_to_str(window_start, format='%Y-%m-%d_%H')
             filepath = 'test_hourfiles/hourfile-%s.mseed' % timestring
-            
-            # directory parts in the path will be created as neccessary
             io.save(traces, filepath)
 
-
-        
+* in each iteration we get all data for the current time window as a list of traces
 * the traces emmited by pile.chopper() 'know' the time window to which
   they belong; it is stored in the attributes trace.wmin and trace.wmax.
   note: trace.tmin (its onset) must not be equal to trace.wmin

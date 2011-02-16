@@ -79,9 +79,6 @@ Reorganizing a dataset into hour-files
         
         if traces:    # the list could be empty due to gaps
             
-            # the traces emmited by pile.chopper() 'know' the time window to which
-            # they belong; it is stored in the attributes trace.wmin and trace.wmax.
-            # note: trace.tmin must not be equal to trace.wmin
             
             window_start = traces[0].wmin
             
@@ -90,4 +87,10 @@ Reorganizing a dataset into hour-files
             
             # directory parts in the path will be created as neccessary
             io.save(traces, filepath)
+
+
         
+* the traces emmited by pile.chopper() 'know' the time window to which
+  they belong; it is stored in the attributes trace.wmin and trace.wmax.
+  note: trace.tmin (its onset) must not be equal to trace.wmin
+* directory parts in the output path will be created as neccessary

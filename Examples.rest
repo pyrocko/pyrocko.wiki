@@ -69,8 +69,7 @@ Reorganizing a dataset into hour-files
     
     # get timestamp for full hour before first data sample in all selected traces
     tmin = calendar.timegm( time.gmtime(p.tmin)[:4] + ( 0, 0 ) )
-        
-            
+    
     # iterate over the data, with a window length of one hour
     for traces in p.chopper(tmin=tmin, tinc=3600):
         if traces:    # the list could be empty due to gaps
@@ -84,3 +83,4 @@ Reorganizing a dataset into hour-files
   they belong; it is stored in the attributes trace.wmin and trace.wmax.
   note: trace.tmin (its onset) must not be equal to trace.wmin
 * directory parts in the output path will be created as neccessary
+* when applying this procedure to a dataset consisting of arbitrarily separated files, it will automatically connect adjacent traces as needed!

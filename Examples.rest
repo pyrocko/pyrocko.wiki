@@ -61,6 +61,7 @@ Reorganizing a dataset into hour-files
 
 
 ::
+
     from pyrocko import pile, io, util
     import time, calendar
     

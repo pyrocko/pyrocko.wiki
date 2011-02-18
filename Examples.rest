@@ -89,9 +89,7 @@ Reorganizing a dataset into hour-files
 Convert MiniSEED to ASCII
 -------------------------
 
-A inefficient, but simple way to convert some MiniSEED traces to ASCII files.
-
-::
+An inefficient, non-portable, non-header-preserving, but simple, method to convert some MiniSEED traces to ASCII tables::
 
     from pyrocko import io
     

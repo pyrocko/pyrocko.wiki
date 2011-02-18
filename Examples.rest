@@ -84,3 +84,23 @@ Reorganizing a dataset into hour-files
   note: trace.tmin (its onset) does not have to be identical to trace.wmin
 * directory parts in the output path will be created as neccessary
 * when applying this procedure to a dataset consisting of arbitrarily separated files, it will automatically connect adjacent traces as needed!
+
+
+Convert MiniSEED to ASCII
+-------------------------
+
+A inefficient, but simple way to convert some MiniSEED traces to ASCII files.
+
+::
+
+    from pyrocko import io
+    
+    traces = io.load('test.mseed')
+    
+    for it, t in enumerate(traces):
+        f = open('test-%i.txt' % it, 'w')
+        
+        for tim, val in zip(t.get_xdata(), t.get_ydata()):
+            f.write( '%20f %20g\n' % (tim,val) )
+        
+        f.close()

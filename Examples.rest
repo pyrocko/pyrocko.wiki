@@ -138,4 +138,4 @@ Here is a complete example using a SAC pole-zero file (`STS2-Generic.polezero.tx
             
     io.save(out_traces, 'displacement.mseed')
 
-.. _`test.mseed`: http://kinherd.org/STS2-Generic.polezero.txt
+.. _`STS2-Generic.polezero.txt`: http://kinherd.org/STS2-Generic.polezero.txt

@@ -70,9 +70,9 @@ h2. Reorganizing a dataset into hour-files
 ```
 
 * in each iteration we get all data for the current time window as a list of traces
-* the traces emmited by pile.chopper() 'know' the time window to which
-  they belong; it is stored in the attributes trace.wmin and trace.wmax.
-  note: trace.tmin (its onset) does not have to be identical to trace.wmin
+* the traces emitted by @pile.chopper()@ 'know' the time window to which
+  they belong; it is stored in the attributes @trace.wmin@ and @trace.wmax@.
+  note: @trace.tmin@ (its onset) does not have to be identical to @trace.wmin@
 * directory parts in the output path will be created as neccessary
 * when applying this procedure to a dataset consisting of arbitrarily separated files, it will automatically connect adjacent traces as needed!
 

@@ -1,8 +1,6 @@
-Installation guide
-==================
+h1. Installation guide
 
-Prerequisites
--------------
+h2. Prerequisites
 
 The following packages are required to use Pyrocko. The more important ones should be available through the package manager on your system. 
 
@@ -22,8 +20,7 @@ The following packages are required to use Pyrocko. The more important ones shou
 .. _slinktool: http://www.iris.edu/data/dmc-seedlink.htm
 .. _rdseed: http://www.iris.edu/software/downloads/rdseed_request.htm
 
-Getting Pyrocko
----------------
+h2. Getting Pyrocko
 
 The simplest way of downloading Pyrocko is by using Git.
 
@@ -33,8 +30,7 @@ The simplest way of downloading Pyrocko is by using Git.
  git clone git://github.com/emolch/pyrocko.git pyrocko
 
 
-Installing the included prerequisites (libmseed and libevresp)
---------------------------------------------------------------
+h2. Installing the included prerequisites (libmseed and libevresp)
 
 If you already have these libraries installed, these steps might not be necessary.
 
@@ -59,8 +55,7 @@ Next, compile and install the evalresp library. Its tarball is also included in 
  sudo make install
  cd ..
 
-Installing Pyrocko
-------------------
+## Installing Pyrocko
 
 Now compile and install Pyrocko itself.
 
@@ -68,8 +63,7 @@ Now compile and install Pyrocko itself.
 
  python setup.py install
 
-Installing Pyrocko to a custom location
----------------------------------------
+h2. Installing Pyrocko to a custom location
 
 If you would like to install it to a different location than ``/usr/local`` (or whatever Python thinks it should be), you may use the ``--prefix`` option of ``setup.py``. You will, of course,  have to adjust the environment variables ``$PATH``, ``$PYTHONPATH``, and ``$LD_LIBRARY_PATH`` to use your custom installation.
 
@@ -79,8 +73,7 @@ If you would like to install it to a different location than ``/usr/local`` (or 
 
 
 
-Updating
---------
+h2. Updating
 
 If you later want to update Pyrocko, run the following from within Pyrocko's top directory:: 
 

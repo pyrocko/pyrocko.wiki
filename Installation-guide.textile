@@ -50,7 +50,7 @@ sudo make install
 cd ..
 ```
 
-## Installing Pyrocko
+h2. Installing Pyrocko
 
 Now compile and install Pyrocko itself.
 

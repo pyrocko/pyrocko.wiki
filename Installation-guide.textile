@@ -21,8 +21,8 @@ h2. Getting Pyrocko
 The simplest way of downloading Pyrocko is by using Git.
 
 ```sh
- cd ~/src/   # or wherever you keep your source packages
- git clone git://github.com/emolch/pyrocko.git pyrocko
+cd ~/src/   # or wherever you keep your source packages
+git clone git://github.com/emolch/pyrocko.git pyrocko
 ```
 
 h2. Installing the included prerequisites (libmseed and libevresp)
@@ -32,30 +32,30 @@ If you already have these libraries installed, these steps might not be necessar
 First compile libmseed. Its tarball is included in the top directory of Pyrocko.
 
 ```sh
- cd pyrocko/
- tar -xzvf libmseed-2.5.1.tar.gz
- cd libmseed/
- make gcc
- cd ..
+cd pyrocko/
+tar -xzvf libmseed-2.5.1.tar.gz
+cd libmseed/
+make gcc
+cd ..
 ```
 
 Next, compile and install the evalresp library. Its tarball is also included in the top directory of Pyrocko. You may install it as a shared library (see below), or try with a static library (if you don't want to install evalresp).
 
-```
- tar -xzvf evalresp-3.3.0.tar.gz
- cd evalresp-3.3.0/
- ./configure --enable-shared
- make
- sudo make install
- cd ..
+```sh
+tar -xzvf evalresp-3.3.0.tar.gz
+cd evalresp-3.3.0/
+./configure --enable-shared
+make
+sudo make install
+cd ..
 ```
 
 ## Installing Pyrocko
 
 Now compile and install Pyrocko itself.
 
-```
- python setup.py install
+```sh
+python setup.py install
 ```
 
 h2. Installing Pyrocko to a custom location
@@ -63,7 +63,7 @@ h2. Installing Pyrocko to a custom location
 If you would like to install it to a different location than ``/usr/local`` (or whatever Python thinks it should be), you may use the ``--prefix`` option of ``setup.py``. You will, of course,  have to adjust the environment variables ``$PATH``, ``$PYTHONPATH``, and ``$LD_LIBRARY_PATH`` to use your custom installation.
 
 ```sh
- python setup.py install --prefix=/bonus
+python setup.py install --prefix=/bonus
 ```
 
 
@@ -72,6 +72,6 @@ h2. Updating
 If you later want to update Pyrocko, run the following from within Pyrocko's top directory:: 
 
 ```sh
- git pull origin master 
- python setup.py install  
+git pull origin master 
+python setup.py install  
 ```

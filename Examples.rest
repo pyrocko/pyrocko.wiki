@@ -106,6 +106,7 @@ An inefficient, non-portable, non-header-preserving, but simple, method to conve
 Restitute traces to displacement using poles and zeros
 ------------------------------------------------------
 
+::
 
     from pyrocko import pz, io, trace
     

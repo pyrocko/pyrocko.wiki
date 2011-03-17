@@ -1,6 +1,5 @@
-----------
- Examples
-----------
+Examples
+========
 
 Load, filter, save
 ------------------

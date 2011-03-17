@@ -1,0 +1,11 @@
+h1. A Wiki for Pyrocko and Snuffler
+
+h2. Mailing list
+
+You may get help on Snuffler and Pyrocko on the "Snuffler mailing list":https://lists.zmaw.de/mailman/listinfo/snuffler. There is no FAQ yet, so *any* question may be asked!
+
+
+h2. Documentation
+
+* [[Installation guide]]
+* [[Examples]]

@@ -6,6 +6,7 @@ Load, filter, save
 
 Read a test file `test.mseed`_, containing a three component seismogram, apply Butterworth lowpass filter to the seismograms and dump the results to a new file.
 
+.. sourcecode:: on
 .. sourcecode:: python
 
 ::

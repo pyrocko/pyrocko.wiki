@@ -76,6 +76,24 @@ h2. Reorganizing a dataset into hour-files
 * directory parts in the output path will be created as neccessary
 * when applying this procedure to a dataset consisting of arbitrarily separated files, it will automatically connect adjacent traces as needed!
 
+h2. Convert SAC to MiniSEED
+
+A very basic SAC to MiniSEED converter:
+
+```python
+from pyrocko import io
+import sys
+
+for filename in sys.argv[1:]:
+    traces = io.load(filename, format='sac')
+    if filename.lower().endswith('.sac'):
+        out_filename = filename[:-4] + '.mseed'
+    else:
+        out_filename = filename + '.mseed'
+
+    io.save(traces, out_filename)
+```
+
 
 h2. Convert MiniSEED to ASCII
 

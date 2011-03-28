@@ -1,6 +1,6 @@
 h1. Writing a snuffling
 
-Snufflings are small Python scripts which extend the functionality of Snuffler. Snuffler looks into the directory @$HOME/.snufflings@ for snufflings. Snufflings can be reloaded at run-time using the menu entry 'Reload Snufflings' in the main menu of Snuffler - no need to restart Snuffler when you modify or add a snuffling.
+Snufflings are small Python scripts which extend the functionality of Snuffler. Snuffler looks into the directory @$HOME/.snufflings@ for snufflings. Snufflings can be reloaded at run-time using the menu entry 'Reload Snufflings' in the main menu of Snuffler - no need to restart Snuffler when a snuffling is modified or added.
 
 h2. An example snuffling to show earthquake catalog information within Snuffler
 

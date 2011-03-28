@@ -16,7 +16,7 @@ The following software packages are required to use Pyrocko. The more important 
 
 h3. How to install some of the prerequisites through the package manager of your system
 
-The exact package names may differ from system to system. Whether there are separate packages for the headers of NumPy and Python (the *-dev packages) is also system specific.
+The exact package names may differ from system to system. Whether there are separate packages for the development headers of NumPy and Python (the *-dev packages) is also system specific.
 
 * Debian GNU/Linux:
 ```sh

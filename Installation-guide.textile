@@ -31,6 +31,7 @@ yum install python numpy scipy PyQt4
 * Ubuntu:
 ```sh
 apt-get install python-numpy python-scipy python-qt4 python-qt4-gl
+```
 
 h2. Getting Pyrocko
 

@@ -4,12 +4,10 @@ h2. Prerequisites
 
 The following packages are required to use Pyrocko. The more important ones should be available through the package manager on your system. _Note:_ The exact package names differ from system to system and whether there are separate packages for the headers of numpy and python (the *-dev packages) is also system specific.
 
-* python-numpy
-* python-numpy-dev
-* python-scipy
-* python-dev
-* python-qt4 (>= v4.4.4, Only needed for the GUI apps)
-* python-qt4-opengl (Only needed for the GUI apps)
+* "Python":http://www.python.org/ including development headers [debian: python + python-dev]
+* "NumPy":http://numpy.scipy.org/ including development headers [debian: python-numpy + python-numpy-dev]
+* "SciPy":http://scipy.org/ [debian: python-scipy]
+* "PyQt4":http://www.riverbankcomputing.co.uk/software/pyqt/intro (>= v4.4.4, Only needed for the GUI apps) [debian: python-qt4 + python-qt4-opengl]
 * libmseed (tarball is included)
 * evalresp (only libevresp from this package, tarball is included, could be made optional)
 * "progressbar":http://pypi.python.org/pypi/progressbar (optional)

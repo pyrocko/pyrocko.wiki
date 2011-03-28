@@ -4,7 +4,7 @@ Snufflings are small Python scripts which extend the functionality of Snuffler. 
 
 h2. An example snuffling to show earthquake catalog information within Snuffler
 
-Put the following code into @$HOME/.snufflings/geofon.py@. It will add four items into the Snufflings sub-menu of Snuffler ("Get GEOFON events", "Get GEOFON events (> M6)", ...). When one of these is selected by the user, the GEOFON web page is queried for earthquake information for the time range visible in Snuffler. For each earthquake found, a marker is displayed in the viewer window.
+Put the following code into @$HOME/.snufflings/geofon.py@. It will add four items into the Snufflings sub-menu of Snuffler ("Get GEOFON events", "Get GEOFON events (> M6)", ...). When one of these is selected by the user, the GEOFON web page is queried for earthquake information for the time range visible in Snuffler. For each earthquake found, a marker is shown in the viewer.
 
 ```python
 from pyrocko.snuffling import Snuffling, Param

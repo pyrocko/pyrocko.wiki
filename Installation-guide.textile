@@ -2,7 +2,7 @@ h1. Installation guide
 
 h2. Prerequisites
 
-The following packages are required to use Pyrocko. The more important ones should be available through the package manager on your system. 
+The following packages are required to use Pyrocko. The more important ones should be available through the package manager on your system. _Note:_ The exact package names differ from system to system and whether there are separate packages for the headers of numpy and python (*-dev) is also system specific.
 
 * python-numpy
 * python-numpy-dev

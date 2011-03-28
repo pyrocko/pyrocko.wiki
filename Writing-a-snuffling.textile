@@ -1,10 +1,10 @@
 h1. Writing a snuffling
 
-Snufflings are small Python scripts which extend the functionality of snuffler. Snuffler looks into the directory $HOME/.snufflings for snufflings.
+Snufflings are small Python scripts which extend the functionality of snuffler. Snuffler looks into the directory @$HOME/.snufflings@ for snufflings.
 
 h2. An example snuffling to show earthquake catalog information within Snuffler
 
-Put the following code into $HOME/.snufflings/geofon.py.
+Put the following code into @$HOME/.snufflings/geofon.py@.
 
 ```python
 from pyrocko.snuffling import Snuffling, Param

@@ -62,6 +62,6 @@ h2. How it works
 
 Snuffler looks into the directory @HOME/.snufflings@ for python scripts (@*.py@). Within each of these it tries to query the function @__snufflings__()@ which should return a list of snuffling objects, which are instances of a snuffling class. A custom snuffling class is created by subclassing @pyrocko.snuffling.Snuffling@. Within the derived class implement the methods @setup()@ and @call()@. @setup()@ is called during initialization of the snuffling object, @call()@ is called when the user selects the menu entry. You may define several snuffling classes within one snuffling source file. You may also return several instances of a single snuffling class from the @__snufflings__()@ function.
 
-The Snuffling base class documentation can be accessed with command @pydoc pyrocko.snuffling.Snuffling@ from the shell. Example snufflings can be found in @pyrocko/snufflings/@ in the pyrocko source code.
+The snuffling base class documentation can be accessed with the command @pydoc pyrocko.snuffling.Snuffling@ from the shell. Example snufflings can be found in @pyrocko/snufflings/@ in the pyrocko source code.
 
 

@@ -20,7 +20,7 @@ The exact package names may differ from system to system. Whether there are sepa
 
 * Debian GNU/Linux:
 ```sh
-apt-get install python python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl
+apt-get install python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl
 ```
 
 * Fedora:

@@ -68,7 +68,7 @@ h2. More examples
 
 h3. Print minimum, maximum, and peak-to-peak amplitudes to the terminal
 
-This is a builtin snuffling of Snuffler. It serves here as a demonstration of how selected trace data can be accessed from within the snuffling.
+This is a built-in snuffling of Snuffler. It serves here as a demonstration of how selected trace data can be accessed from within the snuffling.
 
 ```python
 from pyrocko.snuffling import Snuffling, Param

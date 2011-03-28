@@ -1,5 +1,6 @@
 h1. Writing a snuffling
 
+h2. An example snuffling to show earthquake catalog information within Snuffler
 
 ```python
 from pyrocko.snuffling import Snuffling, Param

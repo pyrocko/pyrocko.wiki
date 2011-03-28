@@ -18,10 +18,19 @@ h3. How to install some of the prerequisites through the package manager of your
 
 The exact package names may differ from system to system. Whether there are separate packages for the headers of NumPy and Python (the *-dev packages) is also system specific.
 
-Debian GNU/Linux:
+* Debian GNU/Linux:
 ```sh
 apt-get install python python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl
 ```
+
+* Fedora:
+```sh
+yum install python numpy scipy PyQt4
+```
+
+* Ubuntu:
+```sh
+apt-get install python-numpy python-scipy python-qt4 python-qt4-gl
 
 h2. Getting Pyrocko
 

@@ -29,7 +29,6 @@ class GeofonEvents(Snuffling):
         else:
             self.set_name('Get GEOFON Events (> M %g)' % self._magmin)
         
-        
     def call(self):
         '''Main work routine of the snuffling.'''
         

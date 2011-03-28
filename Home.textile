@@ -9,3 +9,4 @@ h2. Documentation
 
 * [[Installation guide]]
 * [[Examples]]
+* [[Writing a snuffling]]

@@ -62,7 +62,7 @@ def __snufflings__():
 
 h2. Where to look for more documentation
 
-To write a snuffling, create a custom class which is derived from the class @pyrocko.snuffling.Snuffling@. The Snuffling base class documentation can be accessed with the following command from the shell:
+To create a snuffling, write a Python class which derives from the class @pyrocko.snuffling.Snuffling@. The Snuffling base class documentation can be accessed with the following command from the shell:
 
 ```sh
 pydoc pyrocko.snuffling.Snuffling

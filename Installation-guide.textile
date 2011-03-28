@@ -14,6 +14,10 @@ The following packages are required to use Pyrocko. The more important ones shou
 * "slinktool":http://www.iris.edu/data/dmc-seedlink.htm (optionally, if you want to see live seismograms with snuffslink)
 * "rdseed":http://www.iris.edu/software/downloads/rdseed_request.htm (optionally, if you want to use the rdseed.py module)
 
+h3. Prerequisite packages in popular linux distributions
+
+Debian GNU/Linux: @apt-get install python python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl@.
+
 h2. Getting Pyrocko
 
 The simplest way of downloading Pyrocko is by using Git.

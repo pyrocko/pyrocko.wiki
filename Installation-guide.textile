@@ -4,23 +4,23 @@ h2. Prerequisites
 
 The following software packages are required to use Pyrocko. The more important ones might be available through the package manager on your system (see below).
 
-* "Python":http://www.python.org/ including development headers [debian: python + python-dev]
-* "NumPy":http://numpy.scipy.org/ including development headers [debian: python-numpy + python-numpy-dev]
-* "SciPy":http://scipy.org/ [debian: python-scipy]
-* "PyQt4":http://www.riverbankcomputing.co.uk/software/pyqt/intro (>= v4.4.4, Only needed for the GUI apps) [debian: python-qt4 + python-qt4-opengl]
+* "Python":http://www.python.org/ including development headers
+* "NumPy":http://numpy.scipy.org/ including development headers
+* "SciPy":http://scipy.org/
+* "PyQt4":http://www.riverbankcomputing.co.uk/software/pyqt/intro (>= v4.4.4, Only needed for the GUI apps)
 * libmseed (tarball is included)
 * evalresp (only libevresp from this package, tarball is included, could be made optional)
 * "progressbar":http://pypi.python.org/pypi/progressbar (optional)
 * "slinktool":http://www.iris.edu/data/dmc-seedlink.htm (optionally, if you want to see live seismograms with snuffslink)
 * "rdseed":http://www.iris.edu/software/downloads/rdseed_request.htm (optionally, if you want to use the rdseed.py module)
 
-h3. Prerequisite packages in popular linux distributions
+h3. How to install some of the prerequisites through the package manager of your system
 
-The exact package names differ from system to system and whether there are separate packages for the headers of numpy and python (the *-dev packages) is also system specific.
+The exact package names may differ from system to system. Whether there are separate packages for the headers of numpy and python (the *-dev packages) is also system specific.
 
 Debian GNU/Linux:
-```
-   apt-get install python python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl@
+```sh
+apt-get install python python-dev python-numpy python-numpy-dev python-scipy python-qt4 python-qt4-opengl
 ```
 
 h2. Getting Pyrocko

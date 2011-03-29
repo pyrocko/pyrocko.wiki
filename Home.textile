@@ -9,5 +9,5 @@ You may get help on Snuffler and Pyrocko on the "Snuffler mailing list":https://
 h2. Documentation
 
 * [[Installation guide]]
-* [[Examples]]
+* [[Pyrocko Usage Examples]]
 * [[Writing a snuffling]]

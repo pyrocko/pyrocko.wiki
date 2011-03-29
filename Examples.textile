@@ -1,4 +1,4 @@
-h1. Examples
+h1. Pyrocko Usage Examples
 
 h2. Load, filter, save
 

@@ -55,7 +55,7 @@ h2. Reorganizing a dataset into hour-files
     from pyrocko import pile, io, util
     import time, calendar
     
-    p = pile.make_pile(['test.mseed'])
+    p = pile.make_pile(['test.mseed'])  # could give directories or thousands of filenames here
     
     # get timestamp for full hour before first data sample in all selected traces
     tmin = calendar.timegm( time.gmtime(p.tmin)[:4] + ( 0, 0 ) )

@@ -76,6 +76,39 @@ h2. Reorganizing a dataset into hour-files
 * directory parts in the output path will be created as neccessary
 * when applying this procedure to a dataset consisting of arbitrarily separated files, it will automatically connect adjacent traces as needed!
 
+h2. Downsampling a whole dataset
+
+```python
+from pyrocko import pile, io, util
+import time, calendar
+
+p = pile.make_pile()
+print p.tmin
+print util.time_to_str(p.tmin)
+
+# get timestamp for full hour before first data sample in all selected traces
+tmin = calendar.timegm( time.gmtime(p.tmin)[:4] + ( 0, 0 ) )
+
+# iterate over the data, with a window length of one hour
+    
+tpad = 10.
+target_deltat = 0.1
+    
+for traces in p.chopper(tmin=tmin, tinc=3600., tpad=tpad):
+    
+    
+    if traces:    # the list could be empty due to gaps
+        for tr in traces:
+            finals = tr.downsample_to(target_deltat, snap=True, demean=False)
+            tr.chop(tr.wmin, tr.wmax)
+        
+        window_start = traces[0].wmin
+        timestring = util.time_to_str(window_start, format='%Y-%m-%d_%H')
+        filepath = 'downsampled/%(station)s_%(channel)s_%(mytimestring)s.mseed'
+        
+        io.save(traces, filepath, additional={'mytimestring': timestring})
+```
+
 h2. Convert SAC to MiniSEED
 
 A very basic SAC to MiniSEED converter:

@@ -185,8 +185,9 @@ Here is a complete example using a SAC pole-zero file ("STS2-Generic.polezero.tx
             
     io.save(out_traces, 'displacement.mseed')
 ```
-h2. Distance between two points:
 
+
+h2. Distance between two points
 
 ```
 from pyrocko import orthodrome, model

@@ -189,7 +189,7 @@ Here is a complete example using a SAC pole-zero file ("STS2-Generic.polezero.tx
 
 h2. Distance between two points
 
-```
+```python
 from pyrocko import orthodrome, model
 
 e = model.Event(lat=10., lon=20.)

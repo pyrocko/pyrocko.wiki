@@ -8,7 +8,7 @@ h2. Keystrokes
 | *r* | Reload modified files |
 | *f* | Toggle full screen mode |
 | */* | Enter command |
-| *_space_* | Forward one page in time |
+| *&lt;space&gt;* | Forward one page in time |
 | *b* | Backward one page in time |
 | *_pagedown_* | Scroll tracks one page down |
 | *_pageup_* | Scroll tracks one page up |

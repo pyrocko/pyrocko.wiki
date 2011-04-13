@@ -28,6 +28,6 @@ h2. Mouse
 | Click and drag | Zoom and pan |
 | Click and drag on time axis | Pan only |
 | Wheel | Scroll tracks vertically |
-| *<ctrl>* + Wheel | Change number of tracks shown |
+| *&lt;ctrl&gt;* + Wheel | Change number of tracks shown |
 | Right-click | Menu |
 | Double-click | Enter picking mode |

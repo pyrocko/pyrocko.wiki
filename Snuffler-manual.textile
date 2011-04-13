@@ -27,6 +27,7 @@ h2. Mouse
 
 | Click and drag | Zoom and pan |
 | Click and drag on time axis | Pan only |
+| Click on marker | Select marker |
 | Wheel | Scroll tracks vertically |
 | *&lt;ctrl&gt;* + Wheel | Change number of tracks shown |
 | Right-click | Menu |

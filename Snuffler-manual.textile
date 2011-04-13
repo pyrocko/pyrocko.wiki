@@ -4,7 +4,7 @@ h1. Snuffler Manual
 
 h2. Keystrokes
 
-|=. *q* | Quit |
+|>. *q* | Quit |
 | *r* | Reload modified files |
 | *f* | Toggle full screen mode |
 | */* | Enter command |

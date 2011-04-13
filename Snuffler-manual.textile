@@ -4,10 +4,10 @@ h1. Snuffler Manual
 
 h2. Keystrokes
 
-* *q* : Quit
-* *r* : Reload modified files
-* *f* : Toggle full screen mode
-* */* : Enter command 
+| *q* | Quit |
+| *r* | Reload modified files |
+| *f* | Toggle full screen mode |
+| */* | Enter command |
 
 * *_space_* : Forward one page in time
 * *b* : Backward one page in time

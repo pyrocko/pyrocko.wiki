@@ -5,11 +5,11 @@ h1. Snuffler Manual
 h2. Keystrokes
 
 * *q* - Quit
-* *r* - Reload modified files
-* *f* - Toggle full screen mode
-* */* - Enter command 
+* *r* Reload modified files
+* *f* Toggle full screen mode
+* */* Enter command 
 
-* *<space>* - Forward one page in time
+* *\<space\>* - Forward one page in time
 * *b* - Backward one page in time
 
 * *+* - Show one track more

@@ -9,21 +9,20 @@ h2. Keystrokes
 | *f* | Toggle full screen mode |
 | */* | Enter command |
 
-* *_space_* : Forward one page in time
-* *b* : Backward one page in time
+| *_space_* | Forward one page in time |
+| *b* | Backward one page in time |
+| *_pagedown_* | Scroll tracks one page down |
+| *_pageup_* | Scroll tracks one page up |
+| *+* | Show one track more |
+| *-* | Show one track less |
 
-* *+* : Show one track more
-* *-* : Show one track less
-* *_pagedown_* : Scroll tracks one page down
-* *_pageup_* : Scroll tracks one page up
+| *n* | Go to next marker
+| *p* | Go to previous marker
+| *a* | Select all markers in current view
+| *d* | Deselect all markers
+| *_backspace_* | Delete selected markers
+| *0* ... *5* | Change type of selected marker
 
-* *n* : Go to next marker
-* *p* : Go to previous marker
-* *a* : Select all markers in current view
-* *d* - Deselect all markers
-* *_backspace_* : Delete selected markers
-* *0* ... *5* : Change type of selected marker
-
-* *_escape_* : Abort picking
+| *_escape_* | Abort picking |
 
 

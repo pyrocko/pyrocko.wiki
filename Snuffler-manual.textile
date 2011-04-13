@@ -10,14 +10,14 @@ h2. Keystrokes
 | */* | Enter command |
 | *&lt;space&gt;* | Forward one page in time |
 | *b* | Backward one page in time |
-| *_pagedown_* | Scroll tracks one page down |
-| *_pageup_* | Scroll tracks one page up |
+| *&lt;pagedown&gt;* | Scroll tracks one page down |
+| *&lt;pageup&gt;* | Scroll tracks one page up |
 | *+* | Show one track more |
 | *-* | Show one track less |
 | *n* | Go to next marker |
 | *p* | Go to previous marker |
 | *a* | Select all markers in current view |
 | *d* | Deselect all markers |
-| *_backspace_* | Delete selected markers |
+| *&lt;backspace&gt;* | Delete selected markers |
 | *0* ... *5* | Change type of selected marker |
-| *_escape_* | Abort picking |
+| *&lt;escape&gt;* | Abort picking |

@@ -9,7 +9,7 @@ h2. Keystrokes
 * *f* Toggle full screen mode
 * */* Enter command 
 
-* * <space> * - Forward one page in time
+* *_space_* - Forward one page in time
 * *b* - Backward one page in time
 
 * *+* - Show one track more

@@ -14,16 +14,16 @@ h2. Keystrokes
 
 * *+* - Show one track more
 * *-* - Show one track less
-* *<pagedown>* - Scroll tracks one page down
-* *<pageup>* - Scroll tracks one page up
+* *_pagedown_* - Scroll tracks one page down
+* *_pageup_* - Scroll tracks one page up
 
 * *n* - Go to next marker
 * *p* - Go to previous marker
 * *a* - Select all markers in current view
 * *d* - Deselect all markers
-* *<backspace>* - Delete selected markers
-* *0* - *5* - Change type of selected marker
+* *_backspace_* - Delete selected markers
+* *0* ... *5* - Change type of selected marker
 
-* *<escape>* - Abort picking
+* *_escape_* - Abort picking
 
 

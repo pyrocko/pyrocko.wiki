@@ -4,7 +4,7 @@ h1. Snuffler Manual
 
 h2. Keystrokes
 
-|>. *q* | Quit |
+| *q* | Quit |
 | *r* | Reload modified files |
 | *f* | Toggle full screen mode |
 | */* | Enter command |
@@ -25,4 +25,9 @@ h2. Keystrokes
 
 h2. Mouse
 
-| 
+| Click and drag | Zoom and pan |
+| Click and drag on time axis | Pan only |
+| Wheel | Scroll tracks vertically |
+| *<ctrl>* + Wheel | Change number of tracks shown |
+| Right-click | Menu |
+| Double-click | Enter picking mode |

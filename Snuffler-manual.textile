@@ -16,12 +16,12 @@ h2. Keystrokes
 | *+* | Show one track more |
 | *-* | Show one track less |
 
-| *n* | Go to next marker
-| *p* | Go to previous marker
-| *a* | Select all markers in current view
-| *d* | Deselect all markers
-| *_backspace_* | Delete selected markers
-| *0* ... *5* | Change type of selected marker
+| *n* | Go to next marker |
+| *p* | Go to previous marker |
+| *a* | Select all markers in current view |
+| *d* | Deselect all markers |
+| *_backspace_* | Delete selected markers |
+| *0* ... *5* | Change type of selected marker |
 
 | *_escape_* | Abort picking |
 

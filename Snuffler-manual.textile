@@ -4,7 +4,7 @@ h1. Snuffler Manual
 
 h2. Keystrokes
 
-| *q* | Quit |
+|=. *q* | Quit |
 | *r* | Reload modified files |
 | *f* | Toggle full screen mode |
 | */* | Enter command |
@@ -21,3 +21,8 @@ h2. Keystrokes
 | *&lt;backspace&gt;* | Delete selected markers |
 | *0* ... *5* | Change type of selected marker |
 | *&lt;escape&gt;* | Abort picking |
+
+
+h2. Mouse
+
+| 

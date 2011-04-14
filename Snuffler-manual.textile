@@ -34,5 +34,5 @@ h2. Mouse
 
 h2. Commands
 
-@hide n|s|l|c pattern@
+@hide n|s|l|c <pattern>@
 

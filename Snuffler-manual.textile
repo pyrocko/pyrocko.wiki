@@ -41,7 +41,8 @@ Hide traces whose network, station, location, and channel IDs match a given patt
 @hide <pattern>@ <br/>
 @hide n|s|l|c <pattern>@
 
-The given @<pattern>@ may contain shell-style wildcards 
+The @<pattern>@ argument may contain the following shell-style wildcards:
+
 | * | matches everything |
 | ? | matches any single character |
 | [seq] | matches any character in seq |

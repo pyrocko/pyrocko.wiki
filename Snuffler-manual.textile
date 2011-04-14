@@ -26,6 +26,7 @@ h4. Options
 |  @--pattern=REGEX@     | only include files whose paths match @REGEX@ |
 |  @--stations=STATIONS@ | read station information from file @STATIONS@ |
 |  @--event=EVENT@       | read event information from file @EVENT@ |
+|  @--follow=N@          | follow real time with a window of N seconds |
 |  @--progressive@       | don't wait for file scanning to complete before opening
                        the viewer |
 |  @--force-cache@       | use the cache even when trace attribute spoofing is

@@ -40,7 +40,7 @@ Reduce traces shown in viewer to those matching a given pattern.
 
 @n|s|l|c <pattern>@
 
-@<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether the @n@, @s@, @l@, or @c@ command is used.
+@<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether the @n@, @s@, @l@, or @c@ command is used, respectively.
 
 h3. Hide
 

@@ -34,13 +34,22 @@ h2. Mouse
 
 h2. Commands
 
-h4. Hide
+h3. Hide
+
+Hide traces whose network, station, location, and channel IDs match a given pattern.
 
 @hide <pattern>@ <br/>
 @hide n|s|l|c <pattern>@
 
+The given @<pattern>@ may contain shell-style wildcards 
+| * | matches everything |
+| ? | matches any single character |
+| [seq] | matches any character in seq |
+| [!seq] | matches any character not in seq |
 
-h4. Unhide
+h3. Unhide
+
+Unhide traces previously hidden with the @hide@ command.
 
 @unhide <pattern>@ <br/>
 @unhide n|s|l|c <pattern>@

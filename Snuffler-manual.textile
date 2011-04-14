@@ -9,15 +9,15 @@ snuffler [options] waveforms ...
 h2. Command line options
 
 |  @-h@, @--help@          | show this help message and exit |
-|  @--format=FORMAT@     | assume files are of given FORMAT [default: 'from_extension'] |
-|  @--pattern=REGEX@     | only include files whose paths match REGEX |
-|  @--stations=STATIONS@ | read station information from file STATIONS |
-|  @--event=EVENT@       | read event information from file EVENT |
+|  @--format=FORMAT@     | assume files are of given @FORMAT@ [default: @from_extension@] |
+|  @--pattern=REGEX@     | only include files whose paths match @REGEX@ |
+|  @--stations=STATIONS@ | read station information from file @STATIONS@ |
+|  @--event=EVENT@       | read event information from file @EVENT@ |
 |  @--progressive@       | don't wait for file scanning to complete before opening
                        the viewer |
 |  @--force-cache@       | use the cache even when trace attribute spoofing is
                        active (may have silly consequences) |
-|  @--ntracks=N@         | initially use N waveform tracks in viewer [default: 24] |
+|  @--ntracks=N@         | initially use @N@ waveform tracks in viewer [default: @24@] |
 |  @--opengl@            | use OpenGL for drawing |
 |  @--debug@             | print debugging information to stderr |
 

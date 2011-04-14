@@ -54,7 +54,7 @@ The @<pattern>@ argument may contain the following shell-style wildcards:
 
 The pattern matching is done case-insensitive.
 
-*Examples:*
+_Examples:_
 
 To hide any @BHZ@ channels of stations with ID @HAM3@, use @hide *.ham3.*.bhz@.
 

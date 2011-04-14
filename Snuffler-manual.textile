@@ -65,7 +65,7 @@ h3. Unhide
 
 Unhide traces previously hidden with the @hide@ command.
 
-@unhide [<pattern>]@ <br/>
+@unhide [ <pattern> ]@ <br/>
 @unhide n|s|l|c <pattern>@
 
 The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command. When @unhide@ is called without any arguments, all currently active hide patterns are cleared.

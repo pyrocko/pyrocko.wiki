@@ -1,5 +1,18 @@
 h1. Snuffler manual
 
+Snuffler is a seismogram browser.
+
+* read waveforms in Mini-SEED, SAC and other file formats
+* visually browse through seismic waveform archives
+* display real-time data streams
+* snappy interface for zooming, panning, scrolling, filtering, rotating and scaling
+* changes to controls give instantaneous visual feedback
+* transparent handling of traces splitted into many files
+* integrated manual picker
+* extendable with user plugins (snufflings)
+* gap-aware continuous waveform processing framework
+
+
 h2. Invocation
 
 ```

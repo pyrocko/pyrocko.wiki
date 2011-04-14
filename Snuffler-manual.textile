@@ -38,20 +38,22 @@ h3. Quick-search traces
 
 Reduce traces shown in viewer to those matching a given pattern.
 
-@n|s|l|c <pattern>@
+@n|s|l|c [ <pattern> ]@
 
-@<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether the @n@, @s@, @l@, or @c@ command is used, respectively.
+@<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether the @n@, @s@, @l@, or @c@ command is used, respectively. Only one quick-search pattern can be active at any time. The currently active pattern is cleared by specifying no pattern.
 
 h3. Hide
 
 Hide traces whose network, station, location, and channel IDs match a given pattern.
 
-@hide <pattern>@
+@hide <pattern>@<br/>
 @hide n|s|l|c <pattern>@
 
 Using the first form, @<pattern>@ is matched against strings of the form @<network>.<station>.<location>.<channel>@, where the placeholders stand for the corresponding IDs of each trace.
 
 Using the second form, @<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether @n@, @s@, @l@, or @c@ is given as first argument, respectively. For example, @hide s <pattern>@ is short for @hide *.<pattern>.*.*@.
+
+The patterns given to successive invocations of @hide@ are accumulated in a blacklist. To remove patterns from that blacklist, use the @unhide@ command.
 
 _Examples:_
 
@@ -63,10 +65,10 @@ h3. Unhide
 
 Unhide traces previously hidden with the @hide@ command.
 
-@unhide <pattern>@ <br/>
+@unhide [<pattern>]@ <br/>
 @unhide n|s|l|c <pattern>@
 
-The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command.
+The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command. When @unhide@ is called without any arguments, all currently active hide patterns are cleared.
 
 h2. Wildcard patterns
 

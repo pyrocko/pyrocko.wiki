@@ -38,8 +38,12 @@ h3. Hide
 
 Hide traces whose network, station, location, and channel IDs match a given pattern.
 
-@hide <pattern>@ <br/>
+@hide <pattern>@
 @hide n|s|l|c <pattern>@
+
+Using the first form, <pattern> is matched against @<network>.<station>.<location>.<channel>@ where the placeholders stand for the corresponding IDs of each trace.
+
+Using the second form, <pattern> is matched against network, station, location, or channel ID of the trace depending on whether @n@, @s@, @l@, or @c@ is given as first argument, respectively. For example, @hide s <pattern>@ is short for @hide *.<pattern>.*.*@.
 
 The @<pattern>@ argument may contain the following shell-style wildcards:
 
@@ -48,6 +52,14 @@ The @<pattern>@ argument may contain the following shell-style wildcards:
 | [seq] | matches any character in seq |
 | [!seq] | matches any character not in seq |
 
+The pattern matching is done case-insensitive.
+
+h4. Examples
+
+To hide any @BHZ@ channels of stations with ID @HAM3@, use @hide *.ham3.*.bhz@.
+
+To hide all @LHZ@ channels use @hide c lhz@.
+
 h3. Unhide
 
 Unhide traces previously hidden with the @hide@ command.
@@ -55,4 +67,5 @@ Unhide traces previously hidden with the @hide@ command.
 @unhide <pattern>@ <br/>
 @unhide n|s|l|c <pattern>@
 
+The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command.
 

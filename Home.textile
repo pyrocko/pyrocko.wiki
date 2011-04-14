@@ -1,6 +1,6 @@
 h1. Snuffler and Pyrocko Home
 
-Pyrocko is a seismology toolbox and library, written in the Python programming language. Snuffler is a seismic waveform viewer built on top of Pyrocko.
+Pyrocko is a seismology toolbox and library, written in the Python programming language. Snuffler is a seismogram viewer built on top of Pyrocko.
 
 h2. Mailing list
 

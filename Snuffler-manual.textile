@@ -6,7 +6,7 @@ h2. Invocation
 snuffler [options] waveforms ...
 ```
 
-h2. Command line options
+h4. Options
 
 |  @-h@, @--help@          | show this help message and exit |
 |  @--format=FORMAT@     | assume files are of given @FORMAT@ [default: @from_extension@] |

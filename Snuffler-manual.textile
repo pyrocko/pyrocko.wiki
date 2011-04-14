@@ -39,3 +39,10 @@ h3. Hide
 @hide <pattern>@ <br/>
 @hide n|s|l|c <pattern>@
 
+
+h3. Unhide
+
+@unhide <pattern>@ <br/>
+@unhide n|s|l|c <pattern>@
+
+

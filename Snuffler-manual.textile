@@ -41,7 +41,7 @@ Hide traces whose network, station, location, and channel IDs match a given patt
 @hide <pattern>@
 @hide n|s|l|c <pattern>@
 
-Using the first form, @<pattern>@ is matched against a string @<network>.<station>.<location>.<channel>@, where the placeholders stand for the corresponding IDs of each trace.
+Using the first form, @<pattern>@ is matched against strings of the form @<network>.<station>.<location>.<channel>@, where the placeholders stand for the corresponding IDs of each trace.
 
 Using the second form, @<pattern>@ is matched against network, station, location, or channel ID of the trace depending on whether @n@, @s@, @l@, or @c@ is given as first argument, respectively. For example, @hide s <pattern>@ is short for @hide *.<pattern>.*.*@.
 

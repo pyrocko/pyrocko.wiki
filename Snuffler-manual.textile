@@ -22,7 +22,6 @@ h2. Keystrokes
 | *0* ... *5* | Change type of selected marker |
 | *&lt;escape&gt;* | Abort picking |
 
-
 h2. Mouse
 
 | Click and drag | Zoom and pan |
@@ -32,3 +31,7 @@ h2. Mouse
 | *&lt;ctrl&gt;* + wheel | Change number of tracks shown |
 | Right-click | Menu |
 | Double-click | Enter picking mode |
+
+h2. Commands
+
+| `hide` | 

@@ -1,4 +1,4 @@
-h1. Snuffler Manual
+h1. Snuffler manual
 
 
 

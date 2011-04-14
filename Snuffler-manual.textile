@@ -68,7 +68,7 @@ Unhide traces previously hidden with the @hide@ command.
 
 The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command.
 
-h2. Trace-ID patterns
+h2. Wildcard patterns
 
 Some of snuffler's commands take a @<pattern>@ argument. These may contain the following shell-style wildcards:
 

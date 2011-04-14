@@ -56,9 +56,9 @@ The pattern matching is done case-insensitive.
 
 _Examples:_
 
-To hide any @BHZ@ channels of stations with ID @HAM3@, use @hide *.ham3.*.bhz@.
-
-To hide all @LHZ@ channels use @hide c lhz@.
+* To hide any @BHZ@ channels of stations with ID @HAM3@, use @hide *.ham3.*.bhz@.
+* To hide all @LHZ@ channels use @hide c lhz@.
+* To hide any @LHE@ and @LHN@ channels use @hide c lh[en]@
 
 h3. Unhide
 

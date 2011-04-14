@@ -8,7 +8,7 @@ snuffler [options] waveforms ...
 
 h4. Options
 
-|  @-h@, @--help@          | show this help message and exit |
+|  @-h@, @--help@          | show this message and exit |
 |  @--format=FORMAT@     | assume files are of given @FORMAT@ [default: @from_extension@] |
 |  @--pattern=REGEX@     | only include files whose paths match @REGEX@ |
 |  @--stations=STATIONS@ | read station information from file @STATIONS@ |

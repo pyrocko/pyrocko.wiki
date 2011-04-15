@@ -27,7 +27,7 @@ The given @waveforms@ can be any combination of the following data sources:
 
 The following pseudo URLs are supported:
 
-| @seedlink://<host>/<pattern>@ | Acquire data through SeedLink from given <host>. <br/> The specified @<pattern>@ is matched against strings of the form @<network>.<station>.<location>.<channel>@, where the placeholders stand for the corresponding IDs of each trace. |
+| @seedlink://<host>/<pattern>@ | Acquire data through SeedLink from given <host>. <br/> The specified @<pattern>@ is matched against <br/> strings of the form @<network>.<station>.<location>.<channel>@,  <br/> where the placeholders stand for the corresponding IDs of each trace. |
 | @usb628://<path>?<rate>@ | Acquire data from a USB628 module. |
 | @cam://<path>@ | Acquire data from Hamburg Univerisity Wiechert camera module. |
 

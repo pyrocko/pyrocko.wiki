@@ -19,10 +19,10 @@ h2. Invocation
 snuffler [options] waveforms ...
 ```
 
-The given @waveforms@ can be combinations of the following data sources:
+The given @waveforms@ can be any combinations of the following data sources:
 
-* files in the supported formats
-* directories, which are recursively seached for files in supported formats
+* waveform files of supported formats
+* directories, which are recursively seached for waveform files
 * pseudo URLs, which are used to open real-time data streams from different sources
 
 The following pseudo URLs are supported:

@@ -86,7 +86,7 @@ h2. Mouse
 
 h2. Commands
 
-Pressing *:* in the trace viewer enters command mode. To leave command mode press *<return>*. 
+Pressing "*:*" in the trace viewer enters command mode. To leave command mode press *&lt;return&gt;*. 
 
 Some of snuffler's commands take a @<pattern>@ argument. These may contain the following shell-style wildcards:
 

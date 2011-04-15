@@ -19,7 +19,7 @@ h2. Invocation
 snuffler [options] waveforms ...
 ```
 
-The given @waveforms@ can be any combinations of the following data sources:
+The given @waveforms@ can be any combination of the following data sources:
 
 * waveform files of supported formats
 * directories, which are recursively seached for waveform files

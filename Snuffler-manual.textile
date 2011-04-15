@@ -86,7 +86,15 @@ h2. Mouse
 
 h2. Commands
 
-Pressing *:* in the trace viewer enters command mode. To leave command mode press *<return>*.
+Pressing *:* in the trace viewer enters command mode. To leave command mode press *<return>*. Some of snuffler's commands take a @<pattern>@ argument. These may contain the following shell-style wildcards:
+
+| * | matches everything |
+| ? | matches any single character |
+| [seq] | matches any character in seq |
+| [!seq] | matches any character not in seq |
+
+The pattern matching is done case-insensitive.
+
 
 h3. Quick-search traces
 
@@ -124,13 +132,4 @@ Unhide traces previously hidden with the @hide@ command.
 
 The @<pattern>@ argument must exactly correspond to a pattern previously given to the @hide@ command. When @unhide@ is called without any arguments, all currently active hide patterns are cleared.
 
-h2. Wildcard patterns
 
-Some of snuffler's commands take a @<pattern>@ argument. These may contain the following shell-style wildcards:
-
-| * | matches everything |
-| ? | matches any single character |
-| [seq] | matches any character in seq |
-| [!seq] | matches any character not in seq |
-
-The pattern matching is done case-insensitive.

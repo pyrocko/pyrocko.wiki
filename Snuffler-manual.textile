@@ -59,7 +59,7 @@ h2. Keystrokes
 | *q* | Quit |
 | *r* | Reload modified files |
 | *f* | Toggle full screen mode |
-| */* | Enter command |
+| *:* | Enter command |
 | *&lt;space&gt;* | Forward one page in time |
 | *b* | Backward one page in time |
 | *&lt;pagedown&gt;* | Scroll tracks one page down |
@@ -85,6 +85,8 @@ h2. Mouse
 | Double-click | Enter picking mode |
 
 h2. Commands
+
+Pressing *:* in the trace viewer enters command mode. To leave command mode press *<return>*.
 
 h3. Quick-search traces
 

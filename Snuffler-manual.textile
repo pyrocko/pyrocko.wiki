@@ -19,6 +19,19 @@ h2. Invocation
 snuffler [options] waveforms ...
 ```
 
+The @waveforms@ arguments can be
+
+* files in the supported formats
+* directories, which are recursively seached for files in supported formats
+* pseudo URLs, which are used to open real-time data streams from different sources
+
+The following pseudo URLs are supported:
+
+| @seedlink://<hostname>/<pattern>@ | acquire data through SeedLink from given host |
+| @usb628://<path>?<rate>@ | acquire data from a USB628 module |
+| @cam://<path>@ | acquire data from Hamburg Univerisity Wiechert camera module |
+
+
 h4. Options
 
 |  @-h@, @--help@          | show this message and exit |

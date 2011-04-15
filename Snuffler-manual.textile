@@ -27,7 +27,7 @@ Input @waveforms@ can be any combination of the following data sources:
 
 The following pseudo URLs are supported:
 
-* @seedlink://<host>[:<port>]/<pattern>@ <br/><br/> Acquire data through SeedLink from given @<host>@.  The specified @<pattern>@ is matched against strings of the form @<network>.<station>.<location>.<channel>@,   where the placeholders stand for the corresponding IDs of each SeedLink data stream. 
+* @seedlink://<host>[:<port>]/<pattern>@ <br/><br/> Acquire data through SeedLink from given @<host>@.  The specified @<pattern>@ is matched against strings of the form @<network>.<station>.<location>.<channel>@,   where the placeholders stand for the corresponding IDs of each SeedLink data stream. To use this feature, @slinktool@ must be installed.
 
 * @school://<device>@ <br/><br/> Acquire data through serial line from "school seismometer".
 

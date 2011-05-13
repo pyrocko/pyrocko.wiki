@@ -35,7 +35,7 @@ h2. Extracting part of a trace
 ```python
     from pyrocko import io
     
-    traces = io.load('test.mseed')
+    traces = list(io.load('test.mseed'))
     t = traces[0]
     print 'original:', t
     

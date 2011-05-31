@@ -204,6 +204,7 @@ h2. Distance between two points
     print 'Distance between e and s is %g km' % (s.dist_m/1000.)
 ```
 
+h2. Convert a dataset from Mini-SEED to SAC format
 
 ```python
     from pyrocko import pile, io, util, model

@@ -8,7 +8,4 @@ You may get help on Snuffler and Pyrocko on the "Snuffler mailing list":https://
 
 h2. Documentation
 
-* [[Installation guide]]
-* [[Snuffler manual|Snuffler Manual]]
-* [[Pyrocko programming examples|Examples]]
-* [[Writing a snuffling]]
+* "Pyrocko Manual":http://emolch.github.com/pyrocko/

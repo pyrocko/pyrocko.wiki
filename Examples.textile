@@ -1,4 +1,0 @@
-h1. Pyrocko Usage Examples
-
-This page may now be found in the new "Pyrocko Manual":http://emolch.github.com/pyrocko/.
-
